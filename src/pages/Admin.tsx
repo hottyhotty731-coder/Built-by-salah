@@ -81,8 +81,9 @@ export default function Admin() {
     try {
       const provider = new GoogleAuthProvider();
       await signInWithPopup(auth, provider);
-    } catch (error) {
+    } catch (error: any) {
       console.error("Login failed", error);
+      alert(`Login failed: ${error.message}\n\nIf the popup closes instantly, ensure this app's URL is added to "Authorized Domains" in your Firebase Authentication settings, or try opening the app in a new tab.`);
     }
   };
 
