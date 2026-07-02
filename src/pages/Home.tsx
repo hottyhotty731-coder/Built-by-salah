@@ -21,6 +21,19 @@ export default function Home() {
           id: doc.id,
           ...doc.data(),
         })) as Project[];
+
+        // Add the statically requested Car Rental project
+        data.push({
+          id: 'static-car-rental',
+          projectName: 'Car Rental',
+          description: 'A sleek, premium car rental web application. Users can seamlessly check real-time vehicle availability, browse models, and book instantly. It includes a powerful admin dashboard to control inventory, monitor active rentals, and manage fleet availability.',
+          thumbnailUrl: 'https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&w=1200&q=80',
+          websiteUrl: 'https://car-rental10.netlify.app/',
+          techTags: ['Live Availability', 'Admin Dashboard', 'Online Booking'],
+          featured: true,
+          order: 999,
+        });
+
         setProjects(data);
         setLoading(false);
       },

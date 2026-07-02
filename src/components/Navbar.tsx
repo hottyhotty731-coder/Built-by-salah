@@ -19,12 +19,6 @@ export default function Navbar() {
           <a href="/#contact" className="hover:text-white transition-colors">
             Contact
           </a>
-          <Link
-            to="/admin"
-            className="px-5 py-2.5 bg-white/10 hover:bg-white/20 rounded-full transition-all text-white border border-white/10 backdrop-blur-md hover:shadow-[0_0_15px_rgba(255,255,255,0.1)]"
-          >
-            Admin
-          </Link>
         </div>
       </div>
     </nav>

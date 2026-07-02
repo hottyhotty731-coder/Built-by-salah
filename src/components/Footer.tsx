@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 export default function Footer() {
   return (
-    <footer className="px-6 py-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6 text-sm bg-black/60 backdrop-blur-md relative z-10">
+    <footer className="px-6 py-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6 text-sm bg-black/60 backdrop-blur-md relative z-10 group/footer">
       <div className="flex flex-col sm:flex-row gap-4 sm:gap-8 text-white/60 items-center text-center sm:text-left">
         <span>
           &copy; {new Date().getFullYear()} Salah. All rights reserved.
@@ -25,6 +25,7 @@ export default function Footer() {
         <a href="#" className="hover:text-white transition-colors">
           GitHub
         </a>
+        <Link to="/admin" className="w-1.5 h-1.5 rounded-full bg-white/5 hover:bg-white/50 transition-colors ml-4" aria-label="Admin"></Link>
       </div>
     </footer>
   );
