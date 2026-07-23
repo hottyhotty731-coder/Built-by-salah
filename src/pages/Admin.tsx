@@ -172,7 +172,7 @@ export default function Admin() {
     );
   }
 
-  if (!user || user.email !== "hottyhotty731@gmail.com") {
+  if (!user || user.email !== "amerkhatib104@gmail.com") {
     return (
       <div className="min-h-screen bg-black flex items-center justify-center p-6 text-center">
         <div className="max-w-md w-full bg-black/40 p-8 rounded-2xl border border-white/5">
@@ -188,10 +188,10 @@ export default function Admin() {
             Sign in with Google
           </button>
 
-          {user && user.email !== "hottyhotty731@gmail.com" && (
+          {user && user.email !== "amerkhatib104@gmail.com" && (
             <p className="text-white/80 text-sm mt-4">
               Unauthorized email: {user.email}. Please sign in with
-              hottyhotty731@gmail.com.
+              amerkhatib104@gmail.com.
             </p>
           )}
 

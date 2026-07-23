@@ -14,16 +14,13 @@ export default function Footer() {
       </div>
       <div className="flex gap-4 sm:gap-6 items-center flex-wrap justify-center text-white/60 font-medium">
         <a
-          href="mailto:contact@example.com"
+          href="mailto:amerkhatib104@gmail.com"
           className="hover:text-white transition-colors"
         >
           Email
         </a>
-        <a href="#" className="hover:text-white transition-colors">
-          Twitter
-        </a>
-        <a href="#" className="hover:text-white transition-colors">
-          GitHub
+        <a href="tel:+96181471523" className="hover:text-white transition-colors">
+          Phone (+961 81 471 523)
         </a>
         <Link to="/admin" className="w-1.5 h-1.5 rounded-full bg-white/5 hover:bg-white/50 transition-colors ml-4" aria-label="Admin"></Link>
       </div>
